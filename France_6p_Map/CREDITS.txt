@@ -1,0 +1,11 @@
+6p - France, map for Battle for Wesnoth 1.18
+Project by zac-carto. Map and scenario files generated with an AI from geographic data.
+Licence: GNU GPL v3 or later. Day/night schedule and music list taken from Battle for Wesnoth (GPL v2 or later).
+
+Data used to place terrain and towns:
+- ESA WorldCover 2021 v200, (c) ESA WorldCover project / contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium, CC BY 4.0
+- AWS Terrain Tiles (Terrarium): SRTM, GMTED2010, ETOPO1 and other sources
+- Natural Earth (public domain)
+- GeoNames, CC BY 4.0
+- france-geojson (IGN / INSEE), regional boundaries
+Data were generalised to 121x86 hexes and modified for gameplay.
